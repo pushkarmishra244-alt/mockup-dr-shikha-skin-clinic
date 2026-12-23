@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Shikha's Skin, Hair &amp; Aesthetics Clinic — Concept Mockup</title>
+<meta name="description" content="Concept homepage mockup for Dr. Shikha's Skin, Hair & Aesthetics Clinic, Ramnagri More, Ashiana-Digha Road, Patna.">
+<style>
+:root{--bg:#fbf7f4;--paper:#ffffff;--sage:#5f7a6a;--sage2:#47604f;--blush:#e9cfc4;--blush2:#f6e8e1;--gold:#b08d57;--ink:#33302c;--muted:#7d766d;--line:#eee3da;--green:#25d366}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.banner{background:var(--sage2);color:#eef4ef;text-align:center;font-size:.82rem;font-weight:600;padding:9px 16px}
+nav{position:sticky;top:0;z-index:20;background:rgba(251,247,244,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:15px 0;flex-wrap:wrap}
+.logo{font-family:Georgia,serif;font-size:1.45rem;color:var(--sage2)}
+.logo span{color:var(--gold);font-style:italic}
+.logo small{display:block;font-family:"Segoe UI",sans-serif;font-size:.58rem;letter-spacing:.4em;text-transform:uppercase;color:var(--muted)}
+.links{display:flex;gap:24px;font-size:.93rem;color:var(--muted);flex-wrap:wrap}
+.links a:hover{color:var(--sage2)}
+.btn{display:inline-block;padding:13px 27px;border-radius:99px;font-weight:700;font-size:.95rem;transition:.2s;border:1px solid transparent;cursor:pointer}
+.btn-sage{background:var(--sage);color:#fff}
+.btn-sage:hover{background:var(--sage2)}
+.btn-ghost{border-color:#d9c8b8;color:var(--sage2);background:transparent}
+.btn-ghost:hover{border-color:var(--sage)}
+.btn-wa{background:var(--green);color:#06280f}
+.hero{padding:82px 0 68px;background:radial-gradient(780px 400px at 88% -10%,rgba(233,207,196,.75),transparent 62%),radial-gradient(640px 360px at -8% 112%,rgba(95,122,106,.16),transparent 60%)}
+.eyebrow{color:var(--gold);letter-spacing:.35em;text-transform:uppercase;font-size:.72rem;font-weight:700;margin-bottom:16px}
+h1{font-size:clamp(2.4rem,5.6vw,3.9rem);line-height:1.12;color:var(--sage2)}
+h1 em{color:var(--gold)}
+.hero p.lead{color:var(--muted);font-size:1.13rem;max-width:630px;margin:20px 0 30px}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-top:52px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px}
+.stat b{display:block;font-size:1.4rem;color:var(--sage2);font-family:Georgia,serif}
+.stat span{color:var(--muted);font-size:.86rem}
+section{padding:72px 0}
+.sec-head{max-width:660px;margin-bottom:42px}
+.sec-head h2{font-size:clamp(1.9rem,4vw,2.55rem);color:var(--sage2);line-height:1.15}
+.sec-head p{color:var(--muted);margin-top:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:30px;transition:.2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(71,96,79,.1)}
+.card .icon{font-size:2rem;margin-bottom:14px}
+.card h3{font-size:1.28rem;color:var(--sage2);margin-bottom:8px}
+.card p{color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);border:1px solid #e3d2b8;border-radius:99px;padding:3px 10px;margin-bottom:14px;font-weight:700}
+.alt{background:var(--blush2)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:start}
+@media(max-width:820px){.split{grid-template-columns:1fr}}
+.doc{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:36px;text-align:center}
+.avatar{width:120px;height:120px;border-radius:50%;margin:0 auto 20px;background:linear-gradient(140deg,var(--blush),var(--sage));display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:2.6rem;color:#fff}
+.doc h3{font-size:1.5rem;color:var(--sage2)}
+.doc .role{color:var(--gold);letter-spacing:.22em;text-transform:uppercase;font-size:.7rem;font-weight:700;margin:6px 0 14px}
+.doc p{color:var(--muted);font-size:.95rem}
+form{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:32px;box-shadow:0 16px 36px rgba(71,96,79,.09)}
+form h3{font-size:1.4rem;color:var(--sage2);margin-bottom:6px}
+form .note{color:var(--muted);font-size:.88rem;margin-bottom:8px}
+label{display:block;font-size:.85rem;font-weight:600;margin:14px 0 6px;color:var(--sage2)}
+input,select,textarea{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:10px;color:var(--ink);padding:12px 14px;font:inherit;font-size:.95rem}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--sage);border-color:transparent}
+form .btn{width:100%;margin-top:22px;text-align:center}
+.form-msg{display:none;margin-top:14px;background:#e9f9ee;border:1px solid #b6e6c4;color:#1c6b34;border-radius:10px;padding:12px 14px;font-size:.9rem}
+.disclaimer{font-size:.82rem;color:var(--muted);border:1px dashed #d9c8b8;border-radius:12px;padding:14px 16px;margin-top:26px;background:var(--paper)}
+footer{background:var(--sage2);color:#dbe7dd;padding:46px 0 34px;font-size:.9rem}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.foot .banner-note{width:100%;border-top:1px dashed rgba(219,231,221,.35);padding-top:18px;margin-top:8px;font-size:.85rem}
+</style>
+</head>
+<body>
+<div class="banner">Concept mockup by Pushkar Mishra, Patna — not the official website. Sample content for illustration.</div>
+<nav><div class="wrap nav">
+  <a class="logo" href="#">Dr. Shikha's <span>Clinic</span><small>Skin · Hair · Aesthetics — Patna</small></a>
+  <div class="links"><a href="#treatments">Treatments</a><a href="#doctor">Doctor</a><a href="#enquire">Appointment</a></div>
+  <a class="btn btn-sage" href="#enquire">Book Appointment</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <p class="eyebrow">Skin · Hair · Aesthetics</p>
+  <h1>Care for your skin,<br>guided by a <em>doctor.</em></h1>
+  <p class="lead">Dr. Shikha's Skin, Hair &amp; Aesthetics Clinic at Ramnagri More, Ashiana-Digha Road — medifacials, Botox and skin &amp; hair treatments planned after a proper consultation.</p>
+  <div class="cta-row">
+    <a class="btn btn-wa" href="#enquire">WhatsApp Appointment (concept)</a>
+    <a class="btn btn-ghost" href="#treatments">Explore Treatments</a>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>UK Board</b><span>certification (per clinic bio)</span></div>
+    <div class="stat"><b>6.5K</b><span>Instagram followers</span></div>
+    <div class="stat"><b>Skin + Hair</b><span>aesthetics under one roof</span></div>
+    <div class="stat"><b>Ramnagri More</b><span>Ashiana-Digha Road, Patna</span></div>
+  </div>
+</div></header>
+
+<section id="treatments"><div class="wrap">
+  <div class="sec-head"><p class="eyebrow">Sample treatment list</p><h2>Treatments</h2><p>Sample list for this concept. Suitability for any treatment is decided only after an in-person consultation with the doctor.</p></div>
+  <div class="grid">
+    <div class="card"><span class="tag">Sample</span><div class="icon">🌿</div><h3>Medifacial</h3><p>Doctor-guided facial treatments tailored to your skin type and concerns.</p></div>
+    <div class="card"><span class="tag">Sample</span><div class="icon">💉</div><h3>Botox</h3><p>Consultation-led aesthetic treatment, planned and administered by the doctor.</p></div>
+    <div class="card"><span class="tag">Sample</span><div class="icon">💇</div><h3>Hair Treatments</h3><p>Assessment-first care for hair fall, scalp health and hair quality concerns.</p></div>
+    <div class="card"><span class="tag">Sample</span><div class="icon">✨</div><h3>Skin Glow</h3><p>Pre-event and maintenance plans for dull, uneven or tired-looking skin.</p></div>
+  </div>
+  <p class="disclaimer">Sample content only. This concept makes no medical claims or promises of results — individual outcomes vary, and the clinic would confirm all treatment details on the live website.</p>
+</div></section>
+
+<section id="doctor" class="alt"><div class="wrap split">
+  <div class="doc">
+    <div class="avatar">S</div>
+    <h3>Dr. Shikha</h3>
+    <p class="role">Skin · Hair · Aesthetics</p>
+    <p>Doctor introduction placeholder for this concept — the live website would carry Dr. Shikha's photo, qualifications (including UK board certification, per clinic bio) and consultation approach here.</p>
+  </div>
+  <div>
+    <p class="eyebrow">Consultation first</p>
+    <h2 style="font-size:clamp(1.9rem,4vw,2.55rem);color:var(--sage2);line-height:1.15">Start with a conversation, not a package</h2>
+    <p style="color:var(--muted);margin-top:16px">Every skin and hair concern is different. The concept flow here is simple: send an appointment enquiry, meet the doctor, and only then decide on a treatment plan together.</p>
+    <div class="cta-row" style="margin-top:26px"><a class="btn btn-sage" href="#enquire">Request an Appointment</a></div>
+  </div>
+</div></section>
+
+<section><div class="wrap split">
+  <div>
+    <p class="eyebrow">Visit us</p>
+    <h2 style="font-size:clamp(1.9rem,4vw,2.55rem);color:var(--sage2);line-height:1.15">Ramnagri More,<br>Ashiana-Digha Road</h2>
+    <p style="color:var(--muted);margin-top:16px">On the live website, this section would carry the clinic's exact address, consultation hours and a Google Maps embed for easy directions.</p>
+  </div>
+  <form id="enquire" onsubmit="return conceptSubmit(event)">
+    <h3>Appointment enquiry</h3>
+    <p class="note">Concept form — not functional yet. On the live site this would open WhatsApp with your details pre-filled.</p>
+    <label for="n">Your name</label><input id="n" placeholder="e.g. Anjali Verma" required>
+    <label for="t">I'm interested in</label>
+    <select id="t"><option>General skin consultation</option><option>Medifacial</option><option>Botox consultation</option><option>Hair treatment</option><option>Skin glow / pre-event</option></select>
+    <label for="d">Preferred date</label><input id="d" type="date">
+    <label for="m">Anything we should know?</label><textarea id="m" rows="3" placeholder="Briefly describe your concern"></textarea>
+    <button class="btn btn-wa" type="submit">Send on WhatsApp (concept)</button>
+    <div class="form-msg" id="msg">This is a concept form, so nothing was sent. On the real website, this button would open WhatsApp.</div>
+  </form>
+</div></section>
+
+<footer><div class="wrap foot">
+  <div><strong style="color:#fff">Dr. Shikha's Skin, Hair &amp; Aesthetics Clinic</strong><br>Ramnagri More, Ashiana-Digha Road, Patna</div>
+  <div>Medifacial · Botox · Skin &amp; Hair Care</div>
+  <p class="banner-note">Concept mockup by Pushkar Mishra, Patna — not the official website. Sample content for illustration.</p>
+</div></footer>
+<script>
+function conceptSubmit(e){e.preventDefault();document.getElementById('msg').style.display='block';return false;}
+</script>
+</body>
+</html>
